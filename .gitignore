@@ -1,0 +1,5 @@
+my-assistant-model/
+assistant-checkpoints/
+__pycache__/
+*.safetensors
+*.bin
